@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy & Terms of Service — Zoo Media Group</title>
+<meta name="description" content="Privacy Policy and Terms of Service for Zoo Media Group AI-powered marketing and media solutions.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Anton&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --zoo-orange:   #FB8453;
+  --zoo-coral:    #E97966;
+  --zoo-rose:     #CF5F7A;
+  --zoo-plum:     #A8458E;
+  --zoo-purple:   #5C2EB8;
+  --zoo-deep:     #3B1C82;
+  --zoo-navy:     #190A3D;
+  --zoo-ink:      #0B0715;
+
+  --gold-50:  #FFF8E1; --gold-100: #FFEEB0; --gold-300: #FFD454; --gold-500: #F4B22A; --gold-600: #D89612;
+  --ink-0: #FFFFFF; --ink-50: #F7F6FB; --ink-100: #EFEDF4; --ink-200: #DCD9E5; --ink-300: #BAB5C8;
+  --ink-400: #847E97; --ink-500: #56506A; --ink-600: #3A344C; --ink-700: #251F35; --ink-800: #171124; --ink-900: #0B0715;
+
+  --success: #12B76A; --danger: #E53E3E; --warning: #F4B22A;
+
+  --bg: var(--ink-0); --bg-soft: var(--ink-50); --bg-dark: var(--zoo-navy);
+  --fg1: var(--ink-900); --fg2: var(--ink-600); --fg3: var(--ink-400);
+
+  --shadow-xs: 0 1px 2px rgba(23,17,36,.06); --shadow-sm: 0 2px 6px rgba(23,17,36,.08);
+  --shadow-md: 0 8px 20px rgba(23,17,36,.10); --shadow-lg: 0 20px 40px rgba(23,17,36,.14);
+
+  --radius-sm: 8px; --radius-md: 12px; --radius-lg: 18px; --radius-xl: 28px; --radius-pill: 999px;
+
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-display: 'Anton', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  --grad-brand: linear-gradient(140deg, #FB8453 0%, #E97966 30%, #CF5F7A 60%, #A8458E 85%, #5C2EB8 100%);
+  --grad-hero: radial-gradient(1200px 600px at 20% 0%, #4C24A0 0%, #190A3D 60%, #0B0715 100%);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: var(--font-sans); background: var(--bg); color: var(--fg1); -webkit-font-smoothing: antialiased; line-height: 1.6; }
+a { text-decoration: none; color: inherit; }
+
+.container { max-width: 900px; margin: 0 auto; padding: 0 24px; }
+
+/* Navigation */
+.nav { background: var(--ink-900); color: #fff; padding: 14px 0; border-bottom: 1px solid rgba(255,255,255,.06); position: sticky; top: 0; z-index: 100; }
+.nav-inner { display: flex; align-items: center; justify-content: space-between; }
+.nav-brand { display: flex; align-items: center; gap: 12px; font-weight: 900; font-size: 18px; letter-spacing: -.01em; }
+.nav-brand .logo-icon { width: 34px; height: 34px; background: var(--grad-brand); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 18px; }
+.nav-links { display: flex; gap: 32px; align-items: center; font-size: 14px; font-weight: 600; color: rgba(255,255,255,.78); }
+.nav-links a { transition: color .15s; }
+.nav-links a:hover { color: #fff; }
+.nav-cta { background: var(--gold-500); color: var(--ink-900); padding: 10px 20px; border-radius: 999px; font-size: 13px; font-weight: 800; letter-spacing: .02em; transition: transform .15s, box-shadow .25s; }
+.nav-cta:hover { transform: translateY(-1px); box-shadow: 0 10px 30px rgba(244,178,42,.40); }
+
+/* Page Header */
+.page-header { background: var(--grad-hero); color: #fff; padding: 80px 0 60px; text-align: center; position: relative; overflow: hidden; }
+.page-header::before { content: ""; position: absolute; right: -180px; top: -120px; width: 640px; height: 640px; background: var(--grad-brand); border-radius: 50%; filter: blur(70px); opacity: .5; pointer-events: none; }
+.page-header h1 { font-family: var(--font-display); font-weight: 400; font-size: clamp(36px, 5vw, 64px); line-height: .95; text-transform: uppercase; margin-bottom: 12px; position: relative; z-index: 1; }
+.page-header p { font-size: 18px; color: rgba(255,255,255,.8); max-width: 560px; margin: 0 auto; position: relative; z-index: 1; }
+
+/* Content */
+.content { padding: 60px 0; }
+.content-section { margin-bottom: 64px; }
+.content-section h2 { font-size: 28px; font-weight: 800; margin-bottom: 20px; color: var(--ink-900); }
+.content-section h3 { font-size: 20px; font-weight: 700; margin: 32px 0 12px; color: var(--ink-800); }
+.content-section p { font-size: 16px; color: var(--fg2); margin-bottom: 16px; line-height: 1.7; }
+.content-section ul { margin: 16px 0 16px 24px; color: var(--fg2); }
+.content-section li { margin-bottom: 8px; line-height: 1.6; }
+.content-section a { color: var(--zoo-purple); text-decoration: underline; }
+.content-section a:hover { color: var(--zoo-deep); }
+.last-updated { font-size: 14px; color: var(--fg3); font-style: italic; margin-bottom: 32px; }
+
+/* Tabs */
+.tabs { display: flex; gap: 8px; margin-bottom: 40px; border-bottom: 2px solid var(--ink-200); }
+.tab { padding: 14px 24px; font-size: 15px; font-weight: 700; color: var(--fg3); cursor: pointer; border-bottom: 3px solid transparent; margin-bottom: -2px; transition: all .15s; background: none; border: none; border-bottom: 3px solid transparent; font-family: inherit; }
+.tab.active { color: var(--zoo-purple); border-bottom-color: var(--zoo-purple); }
+.tab:hover { color: var(--ink-800); }
+.tab-content { display: none; }
+.tab-content.active { display: block; }
+
+/* Footer */
+.footer { background: var(--ink-900); color: rgba(255,255,255,.7); padding: 60px 0 30px; border-top: 1px solid rgba(255,255,255,.06); }
+.footer-inner { display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 40px; margin-bottom: 40px; }
+.footer-brand { max-width: 320px; }
+.footer-brand .logo { display: flex; align-items: center; gap: 10px; font-weight: 900; font-size: 18px; color: #fff; margin-bottom: 12px; }
+.footer-brand p { font-size: 14px; line-height: 1.6; }
+.footer-links h4 { color: #fff; font-size: 14px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; margin-bottom: 16px; }
+.footer-links ul { list-style: none; }
+.footer-links li { margin-bottom: 10px; }
+.footer-links a { font-size: 14px; transition: color .15s; }
+.footer-links a:hover { color: #fff; }
+.footer-bottom { border-top: 1px solid rgba(255,255,255,.08); padding-top: 24px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; font-size: 13px; color: rgba(255,255,255,.5); }
+
+/* Mobile */
+@media (max-width: 768px) {
+  .nav-links { display: none; }
+  .tabs { flex-direction: column; }
+  .tab { width: 100%; text-align: center; }
+}
+</style>
+</head>
+<body>
+
+<!-- Navigation -->
+<nav class="nav">
+  <div class="container nav-inner">
+    <a href="index.html" class="nav-brand">
+      <div class="logo-icon">🦁</div>
+      <span>Zoo Media Group</span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html#services">Services</a>
+      <a href="index.html#pricing">Pricing</a>
+      <a href="index.html#install">Installation</a>
+      <a href="privacy.html">Privacy & TOS</a>
+      <a href="index.html#contact" class="nav-cta">Book a Call</a>
+    </div>
+  </div>
+</nav>
+
+<!-- Page Header -->
+<header class="page-header">
+  <div class="container">
+    <h1>Privacy & Terms</h1>
+    <p>How we protect your data and the terms that govern our services.</p>
+  </div>
+</header>
+
+<!-- Content -->
+<section class="content">
+  <div class="container">
+    <div class="tabs">
+      <button class="tab active" onclick="showTab('privacy')">Privacy Policy</button>
+      <button class="tab" onclick="showTab('tos')">Terms of Service</button>
+    </div>
+
+    <!-- Privacy Policy -->
+    <div id="privacy" class="tab-content active">
+      <div class="content-section">
+        <p class="last-updated">Last Updated: June 1, 2026</p>
+
+        <h2>Privacy Policy</h2>
+        <p>Zoo Media Group ("we," "us," or "our") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website or use our services.</p>
+
+        <h3>1. Information We Collect</h3>
+        <p>We may collect information about you in a variety of ways, including:</p>
+        <ul>
+          <li><strong>Personal Data:</strong> Name, email address, phone number, billing information, and business details you voluntarily provide when registering for services, booking consultations, or contacting us.</li>
+          <li><strong>Usage Data:</strong> Information about how you interact with our website, including IP address, browser type, pages visited, time spent, and referring URLs.</li>
+          <li><strong>Client Campaign Data:</strong> When you engage our services, we may access your social media accounts, advertising platforms, and CRM systems solely to perform the services you have contracted.</li>
+        </ul>
+
+        <h3>2. How We Use Your Information</h3>
+        <p>We use the information we collect to:</p>
+        <ul>
+          <li>Provide, operate, and maintain our services</li>
+          <li>Process transactions and send related information</li>
+          <li>Communicate with you about your account, services, and updates</li>
+          <li>Improve our website, products, and services</li>
+          <li>Comply with legal obligations and enforce our agreements</li>
+          <li>Send marketing communications (with your consent, which you may withdraw at any time)</li>
+        </ul>
+
+        <h3>3. AI and Automated Processing</h3>
+        <p>As an AI-powered marketing company, we use artificial intelligence tools to:</p>
+        <ul>
+          <li>Analyze marketing performance and generate recommendations</li>
+          <li>Automate content creation and social media posting</li>
+          <li>Process and analyze lead data for campaign optimization</li>
+        </ul>
+        <p><strong>Important:</strong> All AI-generated client campaigns are reviewed and approved by a human manager before public release. We never publish content about your business without your explicit approval at both the planning and production stages.</p>
+
+        <h3>4. Data Sharing and Disclosure</h3>
+        <p>We do not sell your personal information. We may share your information with:</p>
+        <ul>
+          <li><strong>Service Providers:</strong> Third-party vendors who perform services on our behalf (e.g., hosting, payment processing, analytics)</li>
+          <li><strong>Advertising Platforms:</strong> When managing your campaigns, we operate within your existing accounts on platforms like Google, Facebook, LinkedIn, etc.</li>
+          <li><strong>Legal Requirements:</strong> When required by law, subpoena, or to protect our rights and safety</li>
+        </ul>
+
+        <h3>5. Data Security</h3>
+        <p>We implement appropriate technical and organizational measures to protect your personal information, including:</p>
+        <ul>
+          <li>Encryption of sensitive data in transit and at rest</li>
+          <li>Regular security audits and vulnerability assessments</li>
+          <li>Access controls and authentication requirements</li>
+          <li>Daily backups of critical systems</li>
+        </ul>
+
+        <h3>6. Your Rights</h3>
+        <p>Depending on your location, you may have the right to:</p>
+        <ul>
+          <li>Access the personal information we hold about you</li>
+          <li>Request correction or deletion of your data</li>
+          <li>Object to or restrict certain processing activities</li>
+          <li>Request a copy of your data in a portable format</li>
+          <li>Withdraw consent at any time</li>
+        </ul>
+        <p>To exercise these rights, contact us at <a href="mailto:askexcelbc@gmail.com">askexcelbc@gmail.com</a>.</p>
+
+        <h3>7. Children's Privacy</h3>
+        <p>Our services are not directed to individuals under the age of 18. We do not knowingly collect personal information from minors. If we become aware that we have collected information from a minor, we will delete it immediately.</p>
+
+        <h3>8. Cookies and Tracking</h3>
+        <p>We use cookies and similar tracking technologies to enhance your browsing experience, analyze site traffic, and understand where our visitors come from. You can control cookies through your browser settings.</p>
+
+        <h3>9. Changes to This Policy</h3>
+        <p>We may update this Privacy Policy from time to time. We will notify you of any changes by posting the new policy on this page and updating the "Last Updated" date.</p>
+
+        <h3>10. Contact Us</h3>
+        <p>If you have any questions about this Privacy Policy, please contact us at <a href="mailto:askexcelbc@gmail.com">askexcelbc@gmail.com</a>.</p>
+      </div>
+    </div>
+
+    <!-- Terms of Service -->
+    <div id="tos" class="tab-content">
+      <div class="content-section">
+        <p class="last-updated">Last Updated: June 1, 2026</p>
+
+        <h2>Terms of Service</h2>
+        <p>Please read these Terms of Service ("Terms") carefully before using the services offered by Zoo Media Group ("Company," "we," "us," or "our"). By accessing or using our services, you agree to be bound by these Terms.</p>
+
+        <h3>1. Services Description</h3>
+        <p>Zoo Media Group provides AI-powered marketing automation and media production services, including but not limited to:</p>
+        <ul>
+          <li>AI automation workflow design and implementation</li>
+          <li>Social media management and content creation</li>
+          <li>Email and SMS marketing automation</li>
+          <li>Video production, editing, and distribution</li>
+          <li>Brand strategy and visual identity design</li>
+          <li>CRM setup and pipeline management</li>
+          <li>Advertising campaign management</li>
+        </ul>
+
+        <h3>2. Account Registration and Security</h3>
+        <p>To access certain services, you may need to create an account or provide access to existing accounts (e.g., social media, advertising platforms). You are responsible for:</p>
+        <ul>
+          <li>Maintaining the confidentiality of your account credentials</li>
+          <li>All activities that occur under your account</li>
+          <li>Notifying us immediately of any unauthorized use</li>
+          <li>Ensuring your account information is accurate and up-to-date</li>
+        </ul>
+
+        <h3>3. Payment and Billing</h3>
+        <p><strong>Subscription Plans:</strong> Billed monthly in advance. You authorize us to charge your payment method on the billing date.</p>
+        <p><strong>Installation Packages:</strong> One-time fees due upon project commencement unless otherwise agreed in writing.</p>
+        <p><strong>Refunds:</strong> We offer a 14-day money-back guarantee for new subscription plans. Installation packages are non-refundable once work has commenced, but we will work with you to ensure satisfaction.</p>
+        <p><strong>Late Payments:</strong> Accounts past due by more than 15 days may be suspended. A reactivation fee of $50 may apply.</p>
+
+        <h3>4. Service Level and Performance</h3>
+        <p>We strive to deliver high-quality services, but we do not guarantee specific results (e.g., number of leads, sales, or followers). Marketing performance depends on many factors outside our control.</p>
+        <p>We commit to:</p>
+        <ul>
+          <li>Responding to support requests within 1 business day</li>
+          <li>Delivering agreed-upon work within specified timeframes</li>
+          <li>Maintaining open communication about project status</li>
+          <li>Providing monthly performance reports for active subscriptions</li>
+        </ul>
+
+        <h3>5. Client Approval Process</h3>
+        <p><strong>Critical Policy:</strong> All client campaigns involving public release of material require human approval at two stages:</p>
+        <ul>
+          <li><strong>Plan Stage:</strong> Strategy and content plan must be approved before production begins</li>
+          <li><strong>Production Stage:</strong> Final content must be approved before public release</li>
+        </ul>
+        <p>This ensures quality control and prevents embarrassing or damaging content from being published. AI assists in creation but never has final authority to publish client-facing material.</p>
+
+        <h3>6. Intellectual Property</h3>
+        <p><strong>Your Content:</strong> You retain all ownership rights to your existing content, trademarks, and brand assets.</p>
+        <p><strong>Work Product:</strong> Upon full payment, you own the final deliverables we create for you (e.g., videos, graphics, copy). We retain the right to use non-confidential work for portfolio and marketing purposes unless you request otherwise in writing.</p>
+        <p><strong>Our Tools:</strong> We retain ownership of our proprietary tools, templates, systems, and methodologies. You receive a license to use deliverables but not the underlying tools.</p>
+
+        <h3>7. Confidentiality</h3>
+        <p>We treat all client information as confidential. We will not disclose your business information, strategies, or data to third parties except as necessary to perform services or as required by law.</p>
+        <p>We do not collect, generate, or distribute adult content, sexually explicit material, or content that violates Christian morality as defined by the Catholic Church.</p>
+
+        <h3>8. Limitation of Liability</h3>
+        <p>To the maximum extent permitted by law, Zoo Media Group shall not be liable for any indirect, incidental, special, consequential, or punitive damages, including lost profits, arising out of or relating to your use of our services.</p>
+        <p>Our total liability for any claim arising from these Terms shall not exceed the amount you paid us in the 12 months preceding the claim.</p>
+
+        <h3>9. Term and Termination</h3>
+        <p><strong>Subscriptions:</strong> Continue month-to-month until cancelled by either party. You may cancel anytime with 7 days' notice before your next billing date.</p>
+        <p><strong>Installation Packages:</strong> Governed by the project agreement and statement of work.</p>
+        <p><strong>Termination for Cause:</strong> Either party may terminate immediately if the other breaches these Terms and fails to cure within 15 days of written notice.</p>
+        <p><strong>Effect of Termination:</strong> Upon termination, you remain responsible for all outstanding payments. We will provide you with copies of your data and deliverables within 30 days.</p>
+
+        <h3>10. Governing Law</h3>
+        <p>These Terms shall be governed by and construed in accordance with the laws of the Province of Saskatchewan, Canada, without regard to conflict of law principles.</p>
+
+        <h3>11. Dispute Resolution</h3>
+        <p>Any dispute arising from these Terms shall first be addressed through good-faith negotiation. If unresolved within 30 days, either party may pursue mediation or binding arbitration in Regina, Saskatchewan.</p>
+
+        <h3>12. Modifications to Terms</h3>
+        <p>We reserve the right to modify these Terms at any time. We will notify you of material changes via email or through our website. Continued use of our services after changes constitutes acceptance.</p>
+
+        <h3>13. Entire Agreement</h3>
+        <p>These Terms, together with any written agreements or statements of work, constitute the entire agreement between you and Zoo Media Group regarding our services.</p>
+
+        <h3>14. Contact Information</h3>
+        <p>For questions about these Terms, please contact us at <a href="mailto:askexcelbc@gmail.com">askexcelbc@gmail.com</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="logo">
+          <div class="logo-icon" style="width:30px;height:30px;border-radius:8px;font-size:16px;background:linear-gradient(140deg, #FB8453 0%, #E97966 30%, #CF5F7A 60%, #A8458E 85%, #5C2EB8 100%);">🦁</div>
+          <span>Zoo Media Group</span>
+        </div>
+        <p>AI-powered marketing and media solutions for businesses, professionals, and entrepreneurs who refuse to settle for mediocre.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="privacy.html">Terms of Service</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="mailto:askexcelbc@gmail.com">Contact</a></li>
+          <li><a href="index.html">Home</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Zoo Media Group. All rights reserved.</span>
+      <span>Built with ❤️ and AI.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+function showTab(tabName) {
+  // Hide all tab contents
+  document.querySelectorAll('.tab-content').forEach(el => el.classList.remove('active'));
+  // Remove active class from all tabs
+  document.querySelectorAll('.tab').forEach(el => el.classList.remove('active'));
+  // Show selected tab content
+  document.getElementById(tabName).classList.add('active');
+  // Add active class to clicked tab
+  event.target.classList.add('active');
+}
+</script>
+
+</body>
+</html>
